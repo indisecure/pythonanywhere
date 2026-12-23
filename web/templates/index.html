@@ -9,9 +9,10 @@
   </head>
   <body class="container-fluid">
     <h1>Home page</h1>
-    <img src="{% static "bhopal1.jpg" %}" alt=""> <br>
+    <img src="{% static "bhopal1.jpg" %}" alt="" class="img-fluid"> <br>
     <a href="{% url "signup" %}">Signup User</a><br>
     <a href="{% url "signin" %}">Signin User</a><br>
+    <a href="{% url "contact" %}">Contact Me</a><br>
 
     {% for i in messages %}    
     {{ i }}

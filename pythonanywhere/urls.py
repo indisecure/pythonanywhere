@@ -1,6 +1,6 @@
 from django.contrib import admin
-from django.urls import path
-from web.views import index,signup,signin,signout,secure
+from django.urls import path,include
+from web.views import index,signup,signin,signout,secure,contact_view
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -8,7 +8,9 @@ urlpatterns = [
     path('signup',signup, name='signup'),
     path('signin',signin, name='signin'),
     path('signout',signout, name='signout'),
-    path('secure',secure,name='secure')
+    path('secure',secure,name='secure'),
+    path("contact", contact_view, name="contact"),
+    path("anymail/", include("anymail.urls")),
 ]   
 
 # Serve Static and Media files
