@@ -28,4 +28,4 @@ tzdata==2026.6
 urllib3==2.8.1
 whitenoise==6.12.0
 wrapt==2.5.2
-#pip install "django-anymail[resend]"
+#pip install django-anymail[resend]
